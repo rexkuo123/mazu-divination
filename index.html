@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>媽祖靈籤 - 線上求籤</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🙏 媽祖靈籤 🙏</h1>
+            <p class="subtitle">北港朝天宮 六十甲子籤</p>
+        </header>
+
+        <main>
+            <div class="temple-info">
+                <p>誠心祈求，媽祖保佑</p>
+            </div>
+
+            <div class="divination-area" id="divinationArea">
+                <div class="instruction">
+                    <h2>求籤步驟</h2>
+                    <ol>
+                        <li>心中默念您的姓名、出生年月日</li>
+                        <li>誠心說明您想請示的事項</li>
+                        <li>點擊下方「開始求籤」按鈕</li>
+                    </ol>
+                </div>
+
+                <button class="draw-button" id="drawButton" onclick="startDrawing()">
+                    開始求籤
+                </button>
+
+                <div class="result-area" id="resultArea" style="display: none;">
+                    <div class="stick-animation" id="stickAnimation">
+                        <div class="stick">📜</div>
+                    </div>
+                    
+                    <div class="result-content" id="resultContent" style="display: none;">
+                        <div class="stick-number">
+                            <h2 id="stickTitle"></h2>
+                            <p class="fortune-type" id="fortuneType"></p>
+                        </div>
+                        
+                        <div class="poem">
+                            <h3>籤詩</h3>
+                            <p class="poem-text" id="poemText"></p>
+                        </div>
+                        
+                        <div class="interpretation">
+                            <h3>聖意</h3>
+                            <p id="holyMeaning"></p>
+                        </div>
+                        
+                        <div class="interpretation">
+                            <h3>解曰</h3>
+                            <p id="explanation"></p>
+                        </div>
+                        
+                        <div class="fortune-details">
+                            <h3>運勢詳解</h3>
+                            <div class="fortune-grid">
+                                <div class="fortune-item">
+                                    <span class="label">家運：</span>
+                                    <span id="family"></span>
+                                </div>
+                                <div class="fortune-item">
+                                    <span class="label">婚姻：</span>
+                                    <span id="marriage"></span>
+                                </div>
+                                <div class="fortune-item">
+                                    <span class="label">求財：</span>
+                                    <span id="wealth"></span>
+                                </div>
+                                <div class="fortune-item">
+                                    <span class="label">事業：</span>
+                                    <span id="career"></span>
+                                </div>
+                                <div class="fortune-item">
+                                    <span class="label">功名：</span>
+                                    <span id="fame"></span>
+                                </div>
+                                <div class="fortune-item">
+                                    <span class="label">健康：</span>
+                                    <span id="health"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="redraw-button" onclick="resetDivination()">
+                            重新求籤
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>※ 籤詩僅供參考，諸事仍需自身努力 ※</p>
+            <p class="copyright">媽祖保佑 🌟 平安順遂</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
